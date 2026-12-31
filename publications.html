@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications — Entang Wang</title>
+  <meta name="description" content="Publications and preprints by Entang Wang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <div class="sidebar-avatar-box">
+        <img id="sidebar-avatar" class="sidebar-avatar" alt="Entang Wang">
+        <noscript>
+          <style>#sidebar-avatar { display: none; }</style>
+          <img class="sidebar-avatar sidebar-avatar--1" src="images/profile-1.jpg" alt="Entang Wang">
+        </noscript>
+      </div>
+      <script>
+        (function () {
+          var avatars = [
+            { src: 'images/profile-1.jpg', cls: 'sidebar-avatar--1', alt: 'Entang Wang' },
+            { src: 'images/profile-2.jpg', cls: 'sidebar-avatar--2', alt: 'Entang Wang playing football' }
+          ];
+          var idx;
+          try {
+            var saved = sessionStorage.getItem('avatarIndex');
+            if (saved === '0' || saved === '1') {
+              idx = Number(saved);
+            } else {
+              idx = Math.floor(Math.random() * avatars.length);
+              sessionStorage.setItem('avatarIndex', String(idx));
+            }
+          } catch (e) {
+            idx = Math.floor(Math.random() * avatars.length);
+          }
+          var pick = avatars[idx];
+          var img = document.getElementById('sidebar-avatar');
+          img.src = pick.src;
+          img.alt = pick.alt;
+          img.classList.add(pick.cls);
+        })();
+      </script>
+
+      <div class="sidebar-identity">
+        <h2 class="sidebar-name">Entang Wang</h2>
+        <p class="sidebar-title">
+          PhD Student<br>
+          Artificial Intelligence<br>
+          HKUST (Guangzhou)
+        </p>
+      </div>
+
+      <!-- Optional motto or short subtitle (uncomment if desired):
+      <p class="sidebar-bio">
+        Your personal motto here.
+      </p>
+      -->
+
+      <ul class="sidebar-links">
+        <li>
+          <button type="button" id="copy-email" class="sidebar-link-btn" data-email="maxewang10@gmail.com" title="Click to copy maxewang10@gmail.com" aria-label="Copy email address maxewang10@gmail.com">
+            <svg class="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span class="sidebar-link-label">Email</span>
+          </button>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=TfPdhYsAAAAJ" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+            <span>Google Scholar</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://orcid.org/0009-0002-6493-0189" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/>
+              <line x1="8.5" y1="9.5" x2="8.5" y2="16"/>
+              <circle cx="8.5" cy="7" r="0.6" fill="currentColor" stroke="none"/>
+              <path d="M12 16V9.5h2.2a3.25 3.25 0 0 1 0 6.5H12z"/>
+            </svg>
+            <span>ORCID</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Maxewang0220" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.rednote.com/user/profile/5f7ef459000000000101d7e3" target="_blank" rel="noopener noreferrer">
+            <span class="icon-mask icon-rednote" aria-hidden="true"></span>
+            <span>RedNote</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <div class="content-wrap">
+      <main class="main">
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="index.html">About</a>
+          <a href="publications.html" class="active">Publications</a>
+          <a href="assets/Entang_Wang_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+        </nav>
+
+        <h1>Publications</h1>
+
+        <h2>Preprints &amp; Workshops</h2>
+
+        <article class="pub">
+          <h3 class="pub-title">
+            <a href="https://arxiv.org/abs/2612.19518" target="_blank" rel="noopener noreferrer">
+              PoFormer: Recurrent Pointer Addressing for Length Generalization
+            </a>
+          </h3>
+          <p class="pub-meta">
+            <span class="author-self">Entang Wang</span>, Tianze Chang, Michael Hahn
+          </p>
+          <p class="pub-venue">
+            NeurIPS 2026 PriGM Workshop (Spotlight) · arXiv:2612.19518
+          </p>
+          <p class="pub-desc">
+            Decouples recurrent Transformer state into a control state and explicit differentiable pointer heads over static input memory, formalized via P-RASP for strong out-of-distribution algorithmic length generalization.
+          </p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2612.19518" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a href="https://arxiv.org/pdf/2612.19518" target="_blank" rel="noopener noreferrer">PDF</a>
+            <!-- Add Code link once public: <a href="...">Code</a> -->
+          </div>
+        </article>
+
+        <h2>Conference &amp; Journal Papers</h2>
+
+        <article class="pub">
+          <h3 class="pub-title">
+            <a href="https://openreview.net/forum?id=HgIx4dYJ5z" target="_blank" rel="noopener noreferrer">
+              How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning
+            </a>
+          </h3>
+          <p class="pub-meta">
+            <span class="author-self">Entang Wang</span>, Yiwei Wang, Aleksandra Bakalova, Michael Hahn
+          </p>
+          <p class="pub-venue">
+            ICML 2026
+          </p>
+          <p class="pub-desc">
+            Shows that multi-shot function vectors decompose into an additive superposition of example-level sub-FVs modulated by context-dependent Query–Key attention reweighting.
+          </p>
+          <div class="pub-links">
+            <a href="https://openreview.net/pdf?id=HgIx4dYJ5z" target="_blank" rel="noopener noreferrer">PDF</a>
+            <!-- Add Code link if public: <a href="...">Code</a> -->
+          </div>
+        </article>
+
+        <article class="pub">
+          <h3 class="pub-title">
+            <a href="https://www.pnas.org/doi/pdf/10.1073/pnas.2601013123" target="_blank" rel="noopener noreferrer">
+              Identifiability of Bayesian Models of Perception
+            </a>
+          </h3>
+          <p class="pub-meta">
+            Michael Hahn, <span class="author-self">Entang Wang</span>, Xue-Xin Wei
+          </p>
+          <p class="pub-venue">
+            PNAS, 2026
+          </p>
+          <p class="pub-desc">
+            Establishes theoretical conditions under which priors, likelihoods, and loss functions of Bayesian observer models can be uniquely recovered from behavioral data across multiple noise levels.
+          </p>
+          <div class="pub-links">
+            <a href="https://www.pnas.org/doi/pdf/10.1073/pnas.2601013123" target="_blank" rel="noopener noreferrer">PDF</a>
+          </div>
+        </article>
+
+        <article class="pub">
+          <h3 class="pub-title">
+            <a href="https://doi.org/10.1109/ICRA55743.2025.11127485" target="_blank" rel="noopener noreferrer">
+              A Data-Efficient Progressive Learning Framework for Robot Scooping Task
+            </a>
+          </h3>
+          <p class="pub-meta">
+            Shuai Wang, <span class="author-self">Entang Wang</span>, Bidan Huang, Chong Zhang, Wei Wang, Yu Zheng
+          </p>
+          <p class="pub-venue">
+            IEEE ICRA 2025
+          </p>
+          <p class="pub-desc">
+            A progressive learning framework for data-efficient robotic scooping of granular materials under complex tool–media interactions.
+          </p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1109/ICRA55743.2025.11127485" target="_blank" rel="noopener noreferrer">DOI</a>
+          </div>
+        </article>
+      </main>
+    </div>
+  </div>
+  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+  <script src="main.js" defer></script>
+</body>
+</html>
